@@ -1,0 +1,9 @@
+[
+  {
+    "id": "1",
+    "title": "Welcome to the Notes API",
+    "content": "This is a sample note created by the REST API. Use POST /notes to add your own, GET /notes to list all, PUT /notes/:id to update, and DELETE /notes/:id to remove.",
+    "createdAt": "2026-12-07T00:00:00.000Z",
+    "updatedAt": "2026-12-07T00:00:00.000Z"
+  }
+]

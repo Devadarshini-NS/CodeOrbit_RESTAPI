@@ -1,0 +1,15 @@
+{
+  "name": "codeorbit-task3-api",
+  "version": "1.0.0",
+  "description": "Simple REST API with Node.js and Express — Task 3 for CodeOrbit Tech Internship",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "keywords": ["nodejs", "express", "rest-api", "internship"],
+  "author": "Deva Darshini N.S."
+}
